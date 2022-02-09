@@ -7,4 +7,3 @@
 
 
 <p><i>For more information, please email the <b>GIFA Token</b> supporting team at support@gifatoken.com.&nbsp; You can also check out the company's official website <a href="www.gifatoken.com " target="_blank">www.gifatoken.com </a>for further information.</i></p>
-</script>`Welcome to the GIFA-Exchange wiki!
