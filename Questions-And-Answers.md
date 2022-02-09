@@ -6,13 +6,5 @@
 </ul><hr /><p></p><h3 class="h3">10) Can I buy and sell GIFA Token?</h3><p></p><p>Yes, anyone can able to buy and sell GIFA Token, there are many ways if you are very procreative. In fact, we can sell it online to an exchange or to some people like friends or anyone who want to buy it. currently, there are people out there who want to buy and own GIFA Token as we speak now. GIFA Token can be sold in the same way as it bought on the exchange. Furthermore, we can purchase luxury cars, real estate, furniture, and spend GIFA Token booking at local hotels and buying goods at the businesses that accept it. GIFA Token can store values much like fine gold and other types of securities.</p><hr /><h3 class="h3">11) What is the price of one GIFA Token?&nbsp;</h3><p></p><p>The price of 1 GIFA Token as of today, 11 January 2022 is trading at $9.87. The price of GIFA Token fluctuates regularly as per the demand and supply. The ongoing market correction is has created a good opportunity to buy the dip now, and save more in the pocket. This period is a perfect moment to become a GIFA Token owner!&nbsp;</p><hr /><p>
 
 
-</p><h3 class="h3"><i style="font-size: medium; font-weight: 400;">Website:&nbsp;<a href="https://www.gifatoken.com">https://www.gifatoken.com</a>&nbsp; /Email:&nbsp;<a href="mailto:info@gifatoken.com">info@gifatoken.com</a>&nbsp; / Tel: +90 39 6116000 (Ext 336 &amp; 339)</i></h3><p></p><p></p><p></p><p></p><p></p><p></p><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5539016106934336"
-     crossorigin="anonymous"></script>
-<!-- science-techniz_leaderboard_AdSense1_728x90_as -->
-<ins class="adsbygoogle"
-     style="display:inline-block;width:728px;height:90px"
-     data-ad-client="ca-pub-5539016106934336"
-     data-ad-slot="7082267808"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
+<p><i>For more information, please email the <b>GIFA Token</b> supporting team at support@gifatoken.com.&nbsp; You can also check out the company's official website <a href="www.gifatoken.com " target="_blank">www.gifatoken.com </a>for further information.</i></p>
 </script>`Welcome to the GIFA-Exchange wiki!
